@@ -1,0 +1,27 @@
+<script>
+    var n=parseInt(prompt("Enter the number"));
+	var i=2;
+	var isPrime=true;
+	if(n<=1)
+	{
+	isPrime=false;
+	}
+    while (i>=1)
+    {
+		if(n%i==0)
+		{
+		isPrime = false;
+		break;
+	 }
+	    i++;
+    }
+    if(isPrime)
+	{
+	 document.write(n+"is a prime");
+	 }
+	 else
+	 {
+	 document.write(n+"is not prime");
+	 }
+   
+</script>
